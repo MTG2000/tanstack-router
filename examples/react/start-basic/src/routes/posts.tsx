@@ -4,6 +4,7 @@ import { fetchPosts } from '../utils/posts'
 export const Route = createFileRoute('/posts')({
   loader: async () => fetchPosts(),
   component: PostsComponent,
+  ssr: false,
 })
 
 function PostsComponent() {
